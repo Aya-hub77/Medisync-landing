@@ -62,11 +62,6 @@
 
     }
     .footer .about, .footer .contact {
-        width: 60%;
-    }
-}
-@media (max-width: 375px) {
-    .footer .about, .footer .contact {
         width: 100%;
     }
 }

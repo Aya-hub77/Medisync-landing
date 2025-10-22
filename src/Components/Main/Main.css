@@ -1,0 +1,46 @@
+.main {
+    background: linear-gradient(rgba(0, 50, 101, 0.4), rgba(0, 50, 101, 0.4)), url('../../assets/main.png') center;
+    width: 100%;
+    background-repeat: no-repeat;
+    height: 100vh;
+    text-align: center;
+    color: #fff;
+}
+.main h2 {
+    font-size: clamp(32px, 3.5vw, 40px);
+    padding-top: 13%;
+}
+.main p {
+    font-size: clamp(18px, 2vw, 28px);
+    line-height: 1.6;
+    width: 60%;
+    margin: 20px auto 0 auto;
+}
+.cta {
+    margin-top: 30px;
+    padding: 12px 30px;
+    font-size: clamp(16px, 1.5vw, 20px);
+    font-weight: 600;
+    background-color: #00B3A4;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.cta:hover {
+    background-color: #009d96;
+}
+@media (max-width: 768px) {
+  .main {
+    background-image: linear-gradient(rgba(0, 50, 101, 0.4), rgba(0, 50, 101, 0.4)), url('../../assets/mobilemain.png');
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+  }
+}
+@media (min-width: 1600px) {
+    .main {
+        height: 80vh;
+    }
+}

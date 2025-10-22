@@ -1,0 +1,86 @@
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #003265;
+    color: white;
+    padding: 50px;
+    gap: 50px;
+    align-items: center;
+}
+.footer .about {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 30%;
+}
+.footer .about h1 {
+    text-align: center;
+}
+.footer .about p {
+    line-height: 1.5;
+}
+.footer .links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+.footer .links h4 {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+.footer .links a {
+    display: block;
+    margin-bottom: 10px;
+    color: #888;
+    font-size: 14px;
+}
+.footer .contact {
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    width: 30%;
+    padding: 20px;
+}
+.footer .contact h4 {
+    color: #003265;
+    font-size: 20px;
+}
+.footer .contact p, .footer .contact span {
+    color: #555;
+    line-height: 1.5;
+    font-size: clamp(14px, 1.2w, 16px);
+}
+.footer .contact p {
+    margin: 10px 0;
+}
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+
+    }
+    .footer .about, .footer .contact {
+        width: 60%;
+    }
+}
+@media (max-width: 375px) {
+    .footer .about, .footer .contact {
+        width: 100%;
+    }
+}
+@media (min-width: 1600px) {
+    .footer {
+        padding: 60px 150px;
+    }
+    .footer .about p, .footer .contact p, .footer .contact span {
+        font-size: 23px;
+    }
+    .footer .links h4 {
+        font-size: 20px;
+    }
+    .footer .links a {
+        font-size: 18px;
+    }
+}

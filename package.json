@@ -1,6 +1,5 @@
 {
   "name": "first",
-  "homepage": "https://Aya-hub77.github.io/First",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,8 +7,6 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "predeploy": "vite build",
-    "deploy": "gh-pages -d dist",
     "preview": "vite preview"
   },
   "dependencies": {

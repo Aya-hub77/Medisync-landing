@@ -16,9 +16,10 @@ Medisync is a responsive, modern landing page for a wellness and supplement bran
  - Material UI icons
 
 ## Live Demo
+[https://medisync-landing.netlify.app](https://medisync-landing.netlify.app)
 
 ## Demo
-[![Screenshot](src/assets/screenshot.png)]
+![Screenshot](src/assets/screenshot.png)
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
